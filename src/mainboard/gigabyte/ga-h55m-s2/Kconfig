@@ -18,6 +18,9 @@ config BOARD_SPECIFIC_OPTIONS
 	select HAVE_ME_BIN
 	select ME_REGION_ALLOW_CPU_READ_ACCESS
 
+config COMPRESS_PRERAM_STAGES
+	default n
+
 config MAINBOARD_DIR
 	default "gigabyte/ga-h55m-s2"
 
